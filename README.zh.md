@@ -140,6 +140,6 @@ npm test
 
 ## 协议
 
-本项目以 [MIT License](LICENSE) 授权。Copyright (c) 2026 SparkTheCreater。
+本项目以 [MIT License](LICENSE) 授权。Copyright (c) 2026 SparkTheCreator。
 
 `public/vendor/mpegts.js` 中的 [mpegts.js](https://github.com/xqq/mpegts.js) 另行遵循 [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)。Copyright (C) 2021 magicxqq。
