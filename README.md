@@ -140,6 +140,6 @@ npm test
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE). Copyright (c) 2026 SparkTheCreater.
+This project is licensed under the [MIT License](LICENSE). Copyright (c) 2026 SparkTheCreator.
 
 [mpegts.js](https://github.com/xqq/mpegts.js) in `public/vendor/mpegts.js` is included under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). Copyright (C) 2021 magicxqq.
