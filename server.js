@@ -1,4 +1,4 @@
-// Copyright (c) 2026 SparkTheCreater
+// Copyright (c) 2026 SparkTheCreator
 // SPDX-License-Identifier: MIT
 
 import http from 'node:http'
